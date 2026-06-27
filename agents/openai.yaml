@@ -1,0 +1,7 @@
+interface:
+  display_name: "Literature Reader"
+  short_description: "Quickly triage and explain academic papers."
+  default_prompt: "Use $literature-reader to read this paper, save a Markdown reader report in the current workspace, and briefly tell me the core takeaway."
+
+policy:
+  allow_implicit_invocation: true
